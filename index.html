@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Environmental Degradation System</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1> Environmental Protection</h1>
+    <p>Awareness and Action for a Sustainable Future</p>
+  </header>
+
+  <nav class="menu">
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('awareness')">Awareness</button>
+    <button onclick="showSection('data')">Environmental Data</button>
+    <button onclick="showSection('actions')">Take Action</button>
+    <button onclick="showSection('causes')">Causes</button>
+    <button onclick="showSection('effects')">Effects</button>
+    <button onclick="showSection('solutions')">Solutions</button>
+    <button onclick="showSection('quiz')">Quiz</button>
+    <button onclick="showSection('about')">About</button>
+  </nav>
+
+  <main class="container">
+    <!-- Home Section -->
+    <section id="home" class="section show">
+      <h2>Welcome to Environmental Protection</h2>
+      <p>Join us in the mission to protect our planet for future generations.</p>
+      <div class="highlight">
+        <p>Our planet faces unprecedented challenges. Together, we can make a difference through awareness, action, and sustainable practices.</p>
+      </div>
+      <img src="images/forest.jpg" alt="Forest">
+    </section>
+
+    <!-- Awareness Section -->
+    <section id="awareness" class="section">
+      <h2>Environmental Issues</h2>
+      <div class="issues-grid">
+        <div class="issue-card">
+          <h3> Deforestation</h3>
+          <p>Forests are disappearing at an alarming rate. We lose thousands of acres daily to logging and land conversion.</p>
+        </div>
+        <div class="issue-card">
+          <h3> Ocean Pollution</h3>
+          <p>Plastic waste and chemical pollutants are destroying marine ecosystems and threatening wildlife.</p>
+        </div>
+        <div class="issue-card">
+          <h3> Climate Change</h3>
+          <p>Rising temperatures are causing extreme weather events and disrupting ecosystems worldwide.</p>
+        </div>
+        <div class="issue-card">
+          <h3> Waste Management</h3>
+          <p>Improper waste disposal leads to soil contamination and environmental degradation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Data Section -->
+    <section id="data" class="section">
+      <h2>Environmental Statistics</h2>
+      <div class="stats-container">
+        <div class="stat-box">
+          <h3>42%</h3>
+          <p>Global forest loss in past 2 decades</p>
+        </div>
+        <div class="stat-box">
+          <h3>5 Trillion</h3>
+          <p>Plastic pieces floating in oceans</p>
+        </div>
+        <div class="stat-box">
+          <h3>1°C</h3>
+          <p>Rise in global temperature since 1900</p>
+        </div>
+        <div class="stat-box">
+          <h3>1 Million</h3>
+          <p>Species at risk of extinction</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Actions Section -->
+    <section id="actions" class="section">
+      <h2>Ways to Make a Difference</h2>
+      <div class="actions-list">
+        <div class="action-item">
+          <h3>Reduce Your Carbon Footprint</h3>
+          <ul>
+            <li>Use public transportation or carpool</li>
+            <li>Switch to renewable energy sources</li>
+            <li>Reduce energy consumption at home</li>
+          </ul>
+        </div>
+        <div class="action-item">
+          <h3>Support Sustainable Practices</h3>
+          <ul>
+            <li>Buy local and organic products</li>
+            <li>Reduce plastic consumption</li>
+            <li>Support eco-friendly businesses</li>
+          </ul>
+        </div>
+        <div class="action-item">
+          <h3>Get Involved</h3>
+          <ul>
+            <li>Join environmental organizations</li>
+            <li>Participate in clean-up initiatives</li>
+            <li>Advocate for environmental policies</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Causes Section -->
+    <section id="causes" class="section">
+      <h2>Causes of Environmental Degradation</h2>
+      <p>1. Deforestation: Cutting trees reduces forest cover and biodiversity.</p>
+      <video width="400" controls>
+        <source src="videos/deforestation.mp4" type="video/mp4">
+      </video>
+      <p>2. Pollution: Factories release harmful gases and waste into environment.</p>
+      <p>3. Poor farming practices: Overgrazing and soil misuse degrade fertile land.</p>
+      <p>4. Industrialization: Expanding industries consume resources and pollute surroundings.</p>
+      <p>5. Urbanization: Rapid city growth destroys habitats and increases waste.</p>
+      <p>6. Overpopulation: Rising human numbers strain natural resources and ecosystems.</p>
+    </section>
+
+    <!-- Effects Section -->
+    <section id="effects" class="section">
+      <h2>Effects</h2>
+      <p>1. Climate Change: Rising temperatures disrupt weather patterns globally.</p>
+      <img src="images/climate.jpg" alt="Climate change">
+      <p>2. Desertification: Land becomes barren due to unsustainable human activities.</p>
+      <p>3. Water Scarcity: Pollution and deforestation reduce clean water availability.</p>
+      <p>4. Soil Degradation: Nutrient loss reduces agricultural productivity significantly.</p>
+      <p>5. Air Pollution: Harmful emissions cause respiratory diseases and global warming.</p>
+      <p>6. Loss of Biodiversity: Species disappear due to habitat destruction worldwide.</p>
+      <img src="images/pollution.jpg" alt="Pollution">
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="section">
+      <h2>Solutions</h2>
+      <p>1. Plant trees: Restores forests, improves air quality, supports wildlife.</p>
+      <img src="images/treeplanting.jpg" alt="Tree planting">
+      <p>2. Recycle waste: Reduces pollution, conserves resources, protects environment.</p>
+      <p>3. Protect forests: Prevents deforestation, preserves biodiversity, stabilizes climate.</p>
+      <p>4. Use clean energy: Solar and wind reduce harmful emissions globally.</p>
+      <p>5. Practice sustainable farming: Conserves soil, water, and agricultural productivity.</p>
+      <p>6. Raise awareness: Educating communities encourages eco-friendly practices worldwide.</p>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="section">
+      <h2>Quiz</h2>
+      <p>What causes deforestation?</p>
+      <button onclick="checkAnswer('cutting')">Cutting trees</button>
+      <button onclick="checkAnswer('planting')">Planting trees</button>
+      <button onclick="checkAnswer('recycling')">Recycling plastic</button>
+      <p id="quiz-result" style="margin-top:15px; font-weight:bold;"></p>
+      <button onclick="resetQuiz()" style="margin-top:10px;">Reset Quiz</button>
+
+      <p style="margin-top:20px;">
+        <a href="https://www.unep.org" target="_blank" 
+           style="font-size:18px; font-weight:bold; color:#d32f2f; text-decoration:none;">
+           Visit UNEP for more information
+        </a>
+      </p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2>About This Initiative</h2>
+      <p>This platform is dedicated to raising awareness about environmental issues and promoting sustainable practices.</p>
+      <p>We believe that through education and collective action, we can create a positive impact on our environment.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Environmental Protection Initiative. Together for a sustainable future.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
